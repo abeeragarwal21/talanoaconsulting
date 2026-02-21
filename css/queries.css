@@ -1,0 +1,173 @@
+@media screen and (max-width: 1100000000px) {
+	.hero-grid-container {
+		grid-template-columns: 1fr;
+	}
+
+	.hero-image-container {
+		order: -1;
+	}
+
+	.circle {
+		bottom: 20%;
+	}
+
+	.section-services {
+		margin: 0;
+	}
+
+	#hero-text {
+		text-align: center;
+	}
+
+	.hero-buttons {
+		justify-content: center;
+		padding: 0;
+	}
+
+	.hero-image {
+		display: none;
+	}
+}
+
+@media screen and (max-width: 1050px) {
+	.blogs-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+@media screen and (max-width: 790px) {
+	.services-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media screen and (max-width: 700px) {
+	.section-hero {
+		padding: 1rem;
+	}
+
+	.main-header {
+		padding: 3.2rem 2rem;
+	}
+
+	.decorative-curve-menu {
+		bottom: -40%;
+		right: -15%;
+	}
+
+	.circle {
+		height: 400px;
+		width: 400px;
+		left: -50%;
+		top: 20%;
+	}
+
+	.client {
+		transform: scale(90%);
+	}
+
+	.section-clients {
+		padding: 5rem 1rem;
+	}
+
+	.clients-grid {
+		grid-template-columns: 1fr 1fr;
+		gap: 1rem;
+	}
+
+	.heading-3 {
+		text-align: center;
+	}
+
+	.footer-columns-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.services-grid {
+		padding: 0;
+	}
+
+	.section-services {
+		padding: 2rem;
+	}
+
+	.section-blog {
+		padding: 2rem;
+	}
+}
+
+@media screen and (max-width: 650px) {
+	.client {
+		transform: scale(80%);
+	}
+
+	.client:hover {
+		transform: scale(90%);
+	}
+
+	.clients-grid {
+		gap: 0px;
+	}
+}
+
+@media screen and (max-width: 570px) {
+	.section-hero {
+		padding: 0rem;
+		margin: 0rem;
+	}
+
+	.heading-1 {
+		font-size: 4rem;
+	}
+
+	.hero-buttons {
+		padding: 0rem;
+	}
+
+	.main-button ion-icon {
+		display: none;
+	}
+
+	.secondary-button ion-icon {
+		display: none;
+	}
+
+	.heading-4 {
+		font-size: 2rem;
+	}
+
+	.heading-3 {
+		font-size: 3.4rem;
+	}
+
+	.circle {
+		display: none;
+	}
+
+	/* .blogs-grid {
+		grid-template-columns: 1fr;
+	} */
+
+	.link-to-blog:link,
+	.link-to-blog:visited {
+		padding: 1rem;
+	}
+}
+
+@media screen and (max-height: 700px) {
+	.header-space {
+		height: 6rem;
+	}
+}
+
+@media screen and (max-width: 1200px) {
+	.clients-grid {
+		grid-template-columns: 1fr 1fr 1fr;
+	}
+}
+
+@media screen and (max-width: 590px) {
+	.clients-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}

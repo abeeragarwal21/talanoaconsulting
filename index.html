@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Talanoa Consulting - HR and People Management - Change Management, Talent Management, Leadership Development, Organisational Development. We change workplaces to make them more efficient, inclusive and effective."
+        />
+        <link rel="stylesheet" href="/css/style.css" />
+        <link rel="stylesheet" href="/css/general.css" />
+        <link rel="stylesheet" href="/css/queries.css" />
+        <title>Talanoa | Home</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="/apple-touch-icon.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/favicon-16x16.png"
+        />
+        <link rel="manifest" href="/site.webmanifest" />
+        <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#4d1434" />
+        <meta name="msapplication-TileColor" content="#ffffff" />
+        <meta name="theme-color" content="#ffffff" />
+    </head>
+    <body class="body">
+        <header class="main-header">
+            <a href="index.html">
+                <img
+                    class="header-logo"
+                    src="img/logo.png"
+                    alt="Talanoa Logo"
+                />
+            </a>
+            <nav class="links">
+                <a href="index.html" class="link">Home</a>
+                <a href="about.html" class="link">About</a>
+                <a href="index.html#services" class="link dropdown-link"
+                    >Services <ion-icon name="chevron-down-outline"></ion-icon
+                ></a>
+                <a href="blog/" class="link">Blog</a>
+                <a href="contact.html" class="secondary-button">Contact Us</a>
+                <nav class="nav-dropdown hidden">
+                    <a
+                        href="organisational-development.html"
+                        class="nav-dropdown-link"
+                        >Organizational Development</a
+                    >
+                    <a
+                        href="leadership-development.html"
+                        class="nav-dropdown-link"
+                        >Leadership Development</a
+                    >
+                    <a href="talent-management.html" class="nav-dropdown-link"
+                        >Talent Management</a
+                    >
+                    <a href="change-management.html" class="nav-dropdown-link"
+                        >Change Management</a
+                    >
+                </nav>
+            </nav>
+            <button class="menu-toggle" title="Menu"></button>
+        </header>
+        <nav class="mobile-menu hidden">
+            <div class="spacing"></div>
+            <a href="index.html" class="mobile-link"
+                ><span>Home</span
+                ><ion-icon name="arrow-forward-outline"></ion-icon
+            ></a>
+            <a href="about.html" class="mobile-link"
+                ><span>About</span
+                ><ion-icon name="arrow-forward-outline"></ion-icon
+            ></a>
+            <a class="mobile-link arrow-rotate"
+                ><span>Services</span>
+                <ion-icon
+                    class="rotating-arrow"
+                    name="arrow-forward-outline"
+                ></ion-icon>
+            </a>
+            <div class="mobile-services-dropdown hidden">
+                <a
+                    href="organisational-development.html"
+                    class="mobile-dropdown-link"
+                    >Organizational Development
+                </a>
+                <a
+                    href="leadership-development.html"
+                    class="mobile-dropdown-link"
+                    >Leadership Development
+                </a>
+                <a href="talent-management.html" class="mobile-dropdown-link"
+                    >Talent Management
+                </a>
+                <a href="change-management.html" class="mobile-dropdown-link"
+                    >Change Management</a
+                >
+            </div>
+            <a href="blog/" class="mobile-link" id="blog-link-mobile"
+                ><span>Blog</span
+                ><ion-icon name="arrow-forward-outline"></ion-icon
+            ></a>
+            <a href="contact.html" class="mobile-link" id="contact-link-mobile"
+                ><span>Contact </span
+                ><ion-icon name="arrow-forward-outline"></ion-icon
+            ></a>
+            <div class="decorative-curve-menu"></div>
+        </nav>
+        <div class="header-space"></div>
+        <main class="main">
+            <section class="section-hero">
+                <div class="circle"></div>
+                <div class="hero-grid-container">
+                    <div class="content-section">
+                        <h1 class="heading-1" id="hero-text">
+                            We build
+                            <span class="text-highlight">people-focused</span>
+                            workplaces through
+                            <span class="text-highlight">collaboration</span>
+                            and meaningful conversation to drive
+                            <span class="text-highlight">impact.</span>
+                        </h1>
+                        <div class="hero-buttons">
+                            <a href="about.html" class="main-button"
+                                ><span>Find out more</span>
+                                <ion-icon
+                                    name="arrow-forward-circle-outline"
+                                ></ion-icon
+                            ></a>
+                            <a href="contact.html" class="secondary-button"
+                                ><span>Contact Us</span>
+                                <ion-icon
+                                    name="arrow-forward-circle-outline"
+                                ></ion-icon
+                            ></a>
+                        </div>
+                    </div>
+                    <div class="hero-image-container"></div>
+                </div>
+            </section>
+            <section class="section-services" id="services">
+                <h2 class="heading-2 center">What we do</h2>
+                <div class="services-grid">
+                    <div class="services-box">
+                        <ion-icon name="library-outline"></ion-icon>
+                        <h4 class="heading-4">Organizational Development</h4>
+                        <p class="service-box-text">
+                            We use data to diagnose issues, improvements,
+                            evaluate interventions, and build capacity for
+                            sustained change and new working methods.
+                        </p>
+                        <a
+                            href="organisational-development.html"
+                            class="secondary-button"
+                            >Find out more</a
+                        >
+                    </div>
+                    <div class="services-box">
+                        <ion-icon name="ribbon-outline"></ion-icon>
+                        <h4 class="heading-4">Leadership Development</h4>
+                        <p class="service-box-text">
+                            Our array of Leadership interventions focus on
+                            ensuring that leaders are equipped to deliver
+                            results, foster innovation and drive inclusivity.
+                        </p>
+                        <a
+                            href="leadership-development.html"
+                            class="secondary-button"
+                            >Find out more</a
+                        >
+                    </div>
+                    <div class="services-box">
+                        <ion-icon name="color-wand-outline"></ion-icon>
+                        <h4 class="heading-4">Talent Management</h4>
+                        <p class="service-box-text">
+                            We take a holistic approach to Talent Management,
+                            enhancing employee experience and developing
+                            practices that drive organizational growth.
+                        </p>
+                        <a
+                            href="talent-management.html"
+                            class="secondary-button"
+                            >Find out more</a
+                        >
+                    </div>
+                    <div class="services-box">
+                        <ion-icon name="compass-outline"></ion-icon>
+                        <h4 class="heading-4">Change Management</h4>
+                        <p class="service-box-text">
+                            We use well-researched Prosci methodology and
+                            assessments to manage all major change
+                            interventions.
+                        </p>
+                        <a
+                            href="change-management.html"
+                            class="secondary-button"
+                            >Find out more</a
+                        >
+                    </div>
+                </div>
+                <div class="link-container">
+                    <a href="about.html" class="main-link margin-top"
+                        >Learn about who we are<ion-icon
+                            name="arrow-forward-outline"
+                        ></ion-icon
+                    ></a>
+                </div>
+            </section>
+            <section class="section-clients">
+                <h2 class="heading-2">Our Clients Include</h2>
+                <div class="clients-grid">
+                    <div class="client">
+                        <img
+                            src="img/clients/atos.png"
+                            alt="Atos"
+                            class="client-img"
+                        />
+                    </div>
+                    <div class="client">
+                        <img
+                            src="img/clients/cmacgm.png"
+                            alt="CMACGM"
+                            class="client-img"
+                        />
+                    </div>
+                    <div class="client">
+                        <img
+                            id="flentas"
+                            src="img/clients/flentas.png"
+                            alt="Flentas"
+                            class="client-img"
+                        />
+                    </div>
+                    <div class="client">
+                        <img
+                            id="vodafone"
+                            src="img/clients/vodafone.png"
+                            alt="Vodafone"
+                            class="client-img"
+                        />
+                    </div>
+                    <div class="client">
+                        <img
+                            id="rubicon"
+                            src="img/clients/rubicon.png"
+                            alt="Rubicon Research"
+                            class="client-img"
+                        />
+                    </div>
+                    <div class="client">
+                        <img
+                            id="metro-brands"
+                            src="img/clients/metro-brands.png"
+                            alt="Metro Brands"
+                            class="client-img"
+                        />
+                    </div>
+                    <div class="client">
+                        <img
+                            id="wri-india"
+                            src="img/clients/wri-india.png"
+                            alt="WRI India"
+                            class="client-img"
+                        />
+                    </div>
+                    <div class="client hover-client">
+                        <p>Your company?</p>
+                        <div class="hover-overlay">
+                            <a href="contact.html" class="hover-overlay-link"
+                                >Contact Us</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section-blog">
+                <h2 class="heading-2">Latest From Our Blog</h2>
+                <div class="blogs-grid">
+                    <div class="blog-post">
+                        <div class="blog-img">
+                            <img
+                                src="/blog/part-4.png"
+                                alt="Blog's title image"
+                            />
+                        </div>
+                        <div class="blog-info">
+                            <a
+                                href="blog/demystifying-people-analytics-4.html"
+                                class="blog-heading"
+                                >Demystifying People Analytics: Part 4
+                            </a>
+                        </div>
+                    </div>
+                    <div class="blog-post">
+                        <div class="blog-img">
+                            <img
+                                src="/blog/part-3.png"
+                                alt="Blog's title image"
+                            />
+                        </div>
+                        <div class="blog-info">
+                            <a
+                                href="blog/demystifying-people-analytics-3.html"
+                                class="blog-heading"
+                                >Demystifying People Analytics: Part 3
+                            </a>
+                        </div>
+                    </div>
+                    <div class="blog-post">
+                        <div class="blog-img">
+                            <img
+                                src="/blog/part-2.webp"
+                                alt="Blog title image"
+                            />
+                        </div>
+                        <div class="blog-info">
+                            <a
+                                href="blog/demystifying-people-analytics-2.html"
+                                class="blog-heading"
+                                >Demystifying People Analytics: Part 2
+                            </a>
+                        </div>
+                    </div>
+                    <a href="blog/" class="blog-post link-to-blog"
+                        >Read More Articles &rarr;</a
+                    >
+                </div>
+            </section>
+            <section class="section-cta">
+                <div class="cta-banner">
+                    <div class="decoration-square"></div>
+                    <h4 class="heading-4">
+                        Do you want to inspire your business?
+                    </h4>
+                    <a href="contact.html" class="main-button"
+                        >Yes, let's do it!</a
+                    >
+                </div>
+            </section>
+        </main>
+        <footer class="main-footer">
+            <div class="footer-columns-grid">
+                <div class="footer-column footer-logo-column">
+                    <img
+                        src="img/logo.png"
+                        class="header-logo"
+                        alt="Talanoa Logo"
+                    />
+                    <div class="social-icons-container">
+                        <a
+                            href="https://linkedin.com/company/talanoaconsulting"
+                            class="social-icon"
+                            target="_blank"
+                            ><ion-icon name="logo-linkedin"></ion-icon
+                        ></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-col-heading">Site Navigation</h5>
+                    <nav class="footer-nav">
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="about.html" class="footer-link">About us</a>
+                        <a href="contact.html" class="footer-link"
+                            >Contact us</a
+                        >
+                        <a href="blog/" class="footer-link">Blog</a>
+                        <a href="privacy.html" class="footer-link"
+                            >Privacy and Terms</a
+                        >
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-col-heading">Our Services</h5>
+                    <nav class="footer-nav">
+                        <a
+                            href="organisational-development.html"
+                            class="footer-link"
+                            >Organizational Development</a
+                        >
+                        <a
+                            href="leadership-development.html"
+                            class="footer-link"
+                            >Leadership Development</a
+                        >
+                        <a href="talent-management.html" class="footer-link"
+                            >Talent Management</a
+                        >
+                        <a href="change-management.html" class="footer-link"
+                            >Change Management</a
+                        >
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-col-heading">Get in touch</h5>
+                    <nav class="footer-nav">
+                        <a
+                            class="footer-link"
+                            href="mailto:info@talanoaconsulting.com"
+                            >info@talanoaconsulting.com</a
+                        >
+                        <a class="footer-link" href="tel:9930194188"
+                            >+91 9930 194188</a
+                        >
+                        <p class="footer-link">
+                            Address : Eco Elegance Society, Marol Church Road,
+                            Andheri East, 400059
+                        </p>
+                        <a href="contact.html" class="footer-link"
+                            >Contact us via our form &rarr;</a
+                        >
+                    </nav>
+                </div>
+            </div>
+            <p class="copyright">Copyright &copy; Talanoa Consulting 2024</p>
+        </footer>
+        <script src="script.js"></script>
+        <script
+            type="module"
+            src="https://cdn.jsdelivr.net/npm/ionicons@latest/dist/ionicons/ionicons.esm.js"
+        ></script>
+        <script>
+            let vh = Math.max(
+                document.documentElement.clientHeight || 0,
+                window.innerHeight || 0,
+            );
+
+            const sectionHeroEl = document.querySelector(".section-hero");
+
+            let heroHeight = sectionHeroEl.offsetHeight;
+
+            const heroText = document.getElementById("hero-text");
+
+            if (heroHeight > vh) {
+                heroText.classList.add("small-heading-text");
+            }
+        </script>
+    </body>
+</html>

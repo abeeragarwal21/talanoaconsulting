@@ -1,0 +1,169 @@
+:root {
+	--white: #ffffff;
+	--black: #000000;
+	--dark: #4d1434;
+	--medium: #865b80;
+	--light: #bca4ce;
+	--blue: #30526a;
+}
+
+main {
+	margin-top: 2rem;
+}
+
+.section-contact {
+	padding: 2rem 8rem;
+}
+
+.contact-form {
+	display: grid;
+	grid-template-columns: 1fr 2fr;
+	width: 100%;
+	border-radius: 15px;
+	overflow: hidden;
+	box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.225);
+}
+
+.heading-side {
+	background-color: var(--dark);
+	color: var(--white);
+	padding: 3rem;
+	position: relative;
+}
+
+.form-side {
+	background-color: var(--white);
+	padding: 3rem;
+	font-size: 1.8rem;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.email-input,
+.phone-input {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	justify-content: center;
+}
+
+#email,
+#phone {
+	background-color: #ced4da;
+	border: none;
+	width: 300px;
+	height: 50px;
+	padding: 1rem;
+	border-radius: 8px;
+	outline: none;
+	color: #000;
+	font-size: 1.6rem;
+	font-family: inherit;
+	transition: all 0.4s;
+	border: 5px solid transparent;
+}
+
+#email:focus,
+#phone:focus {
+	border: 5px solid var(--dark);
+}
+
+.checkbox-input {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.checkbox {
+	padding: 2px;
+}
+
+textarea {
+	background-color: #ced4da;
+	border: none;
+	font-family: inherit;
+	width: 95%;
+	height: 200px;
+	padding: 1rem;
+	border-radius: 8px;
+	color: #000;
+	font-size: 1.6rem;
+	outline: none;
+	transition: all 0.4s;
+	border: 5px solid transparent;
+}
+
+textarea:focus {
+	border: 5px solid var(--dark);
+}
+
+.message-container {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.submit-button {
+	border: none;
+	background-color: var(--blue);
+	padding: 1.3rem 6rem;
+	width: fit-content;
+	border-radius: 100000px;
+	font-size: 1.6rem;
+	font-family: inherit;
+	color: var(--white);
+	font-weight: 500;
+	transition: all 0.4s;
+}
+
+.submit-button:hover,
+.submit-button:active {
+	cursor: pointer;
+	padding: 1.3rem 7rem;
+}
+
+.decorative-curve {
+	background-color: var(--medium);
+	height: 350px;
+	width: 350px;
+	position: absolute;
+	border-radius: 50%;
+	bottom: -30%;
+	left: -20%;
+}
+
+.heading-side-text {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	margin-top: 3rem;
+}
+
+/* Media Queries */
+
+@media screen and (max-width: 1100px) {
+	.heading-2 {
+		font-size: 4rem;
+	}
+}
+
+@media screen and (max-width: 870px) {
+	.contact-form {
+		grid-template-columns: 1fr;
+	}
+
+	.decorative-curve {
+		top: -50%;
+		left: 80%;
+	}
+}
+
+@media screen and (max-width: 560px) {
+	.section-contact {
+		padding: 2rem;
+	}
+}
